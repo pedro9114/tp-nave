@@ -1,0 +1,154 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cobrá y recibí todos los pagos al instante</title>
+    <link rel="stylesheet" href="./styles.css">
+    <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css">
+</head>
+<body>
+<header class="header-principal">
+    <div class="header-box">
+        <a href="#menu-movil-lateral" class="btn-menu-tel" aria-label="Menú móvil">
+            <i class="bi bi-list"></i>
+        </a>
+        <picture class="header-logo">
+            <source media="(max-width: 768px)" srcset="https://navenegocios.ar/content/dam/galicia/nave/images/logo/LogoNave-Mobile.jpg">
+            <img src="https://navenegocios.ar/content/dam/galicia/nave/images/logo/Logo%20Nave.jpg" alt="Logo Nave">
+        </picture>
+        <nav class="nav-pc">
+            <div class="nav-item-desplegable">
+                <a href="#modal-cobros" class="nav-link">Cobros</a>
+                <div id="modal-cobros" class="ventana-modal-fija">
+                    <div class="ventana-modal-contenido">
+                        <a href="#" class="btn-cerrar-modal"><i class="bi bi-x-lg"></i></a>
+                        <h3 class="ventana-modal-titulo">Cobros</h3>
+                        <div class="ventana-modal-lista">
+                            <a href="#" class="opcion-modal">QR</a>
+                            <a href="#" class="opcion-modal">Cobros online</a>
+                            <a href="#" class="opcion-modal">Link de pago</a>
+                            <a href="#" class="opcion-modal">Nave Point</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div class="nav-item-desplegable">
+                <a href="#modal-beneficios" class="nav-link">Beneficios</a>
+                <div id="modal-beneficios" class="ventana-modal-fija">
+                    <div class="ventana-modal-contenido">
+                        <a href="#" class="btn-cerrar-modal"><i class="bi bi-x-lg"></i></a>
+                        <h3 class="ventana-modal-titulo">Beneficios</h3>
+                        <div class="ventana-modal-lista">
+                            <a href="#" class="opcion-modal">Promociones</a>
+                            <a href="#" class="opcion-modal">Plan simple</a>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </nav>
+        <div class="header-actions">
+            <button class="btn-espacio">Espacio Nave</button>
+            <button class="btn-entrar">Entrar a Nave</button>
+        </div>
+    </div>
+</header>
+<div id="menu-movil-lateral">
+    <div class="menu-movil-pantalla">
+        <div class="menu-cerrar">
+            <a href="#" class="btn-cerrar-menu"><i class="bi bi-x-lg"></i></a>
+        </div>
+        <div id="tab-cobros-movil"></div>
+        <div id="tab-beneficios-movil"></div>
+        <div class="menu-movil-contenido">
+            <div class="movil-acciones-row">
+                <a href="#" class="movil-link-accion">Espacio Nave</a>
+                <a href="#" class="movil-link-accion">Entrar a Nave</a>
+            </div>
+            <div class="movil-tabs">
+                <a href="#tab-cobros-movil" class="movil-tab-btn">Cobros</a>
+                <a href="#tab-beneficios-movil" class="movil-tab-btn">Beneficios</a>
+            </div>
+            <div class="contenido-tab-cobros">
+                <div class="lista-desplegable-movil">
+                    <a href="#">QR</a>
+                    <a href="#">Cobros online</a>
+                    <a href="#">Link de pago</a>
+                    <a href="#">Nave Point</a>
+                    <a href="#">Centro de recaudación</a>
+                    <a href="#">Integraciones</a>
+                </div>
+            </div>
+            <div class="contenido-tab-beneficios">
+                <div class="lista-desplegable-movil">
+                    <a href="#">Promociones</a>
+                    <a href="#">Plan Simple</a>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+<div class="menu-movil-overlay"></div>
+<main class="contenido-principal">
+    <section class="seccion-vuelo">
+        <div class="vuelo-box">
+            <h2 class="vuelo-titulo">Te damos la bienvenida al vuelo de tu negocio</h2>
+            <div class="vuelo-tarjetas-contenedor">
+                <div class="tarjeta-beneficio">
+                    <div class="icono-circulo"><i class="bi bi-percent"></i></div>
+                    <h3 class="tarjeta-titulo">Viajá liviano de comisiones</h3>
+                    <p class="tarjeta-parrafo">Vos elegís cuando acreditar la plata de tus ventas, siempre con comisiones bajas.</p>
+                </div>
+                <div class="tarjeta-beneficio">
+                    <div class="icono-circulo"><i class="bi bi-gift"></i></div>
+                    <h3 class="tarjeta-titulo">Promociones que se adaptan a vos</h3>
+                    <p class="tarjeta-parrafo">Activá combos, cuotas o beneficios cuándo y cómo quieras.</p>
+                </div>
+                <div class="tarjeta-beneficio">
+                    <div class="icono-circulo"><i class="bi bi-bar-chart-line"></i></div>
+                    <h3 class="tarjeta-titulo">Todo el control desde la cabina</h3>
+                    <p class="tarjeta-parrafo">Centralizás la información clave en un solo lugar.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    <section class="seccion-cobros">
+        <div class="cobros-box">
+            <h2 class="cobros-titulo">Cobrá como querés, donde querés.</h2>
+            <div class="cobros-tarjetas-contenedor">
+                <div class="tarjeta-cobro">
+                    <div class="contenido-texto">
+                        <h3 class="producto-titulo">QR</h3>
+                        <p class="producto-parrafo">Simple e interoperable, cobrás con dinero en cuenta o tarjeta, desde cualquier billetera desde tu mostrador, web, factura o punto de venta.</p>
+                        <a href="#" class="link-conocer-mas">Conocer más</a>
+                    </div>
+                    <div class="imagen-tarjeta-wrapper">
+                        <img src="https://navenegocios.ar/content/dam/galicia/nave/images/home/img_qr.png" alt="QR" class="imagen-tarjeta">
+                    </div>
+                </div>
+                <div class="tarjeta-cobro">
+                    <div class="imagen-tarjeta-wrapper">
+                        <img src="https://navenegocios.ar/content/dam/galicia/nave/images/home/img_terminal.png" alt="Terminal" class="imagen-tarjeta">
+                    </div>
+                    <div class="contenido-texto">
+                        <h3 class="producto-titulo">Terminal Nave Point</h3>
+                        <p class="producto-parrafo">Aceptá pagos con tarjetas contactless o QR, resolvé cada venta con autonomía.</p>
+                        <a href="#" class="link-conocer-mas">Conocer más</a>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+</main>
+<footer class="footer-principal">
+    <div class="footer-box">
+        <div class="footer-columna-logo"><img src="https://navenegocios.ar/content/dam/galicia/nave/images/logo/LogoNave-Mobile.jpg" alt="logo"></div>
+        <div class="footer-columna"><h4 class="footer-titulo-col">Nave</h4><a href="#">Cobrá con Nave</a><a href="#">Entrar a Nave</a><a href="#">Abrir cuenta</a></div>
+        <div class="footer-columna"><h4 class="footer-titulo-col">Cobros</h4><a href="#">QR</a><a href="#">Cobros online</a><a href="#">Link de pago</a><a href="#">Nave Point</a></div>
+        <div class="footer-columna"><h4 class="footer-titulo-col">Integraciones</h4><a href="#">Nave Developers</a></div>
+        <div class="footer-columna"><h4 class="footer-titulo-col">Beneficios</h4><a href="#">Promociones</a><a href="#">Plan Simple</a></div>
+        <div class="footer-columna"><h4 class="footer-titulo-col">Te puede interesar</h4><a href="#">Galicia</a></div>
+    </div>
+</footer>
+</body>
+</html>
